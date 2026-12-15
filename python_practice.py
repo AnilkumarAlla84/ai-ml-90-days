@@ -59,8 +59,14 @@ def filter_above(numbers, threshold):
 # Exercise 10: FizzBuzz for one number:
 # divisible by 3 and 5 -> "FizzBuzz"; by 3 -> "Fizz"; by 5 -> "Buzz"; else the number as a string.
 def fizzbuzz(n):
-    pass
-
+    strfzbz = ""    
+    if n % 3 == 0:
+        strfzbz += "Fizz"
+    if n % 5 == 0:
+        strfzbz += "Buzz"
+    if strfzbz == "":
+        return str(n)
+    return strfzbz
 
 # ---- Tests: do not edit below this line ----
 def check(name, got, expected):
