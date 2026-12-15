@@ -4,5 +4,5 @@
 
 Week 1: Python from zero - In progress (Dec 14- Dec 20)
 =======================================================
-12/14: completed practice exercise with 1-2. Passed 3/14
-12/15: completed fizzbuzz exercise 10. passed 7/17
+12/14: completed practice exercise with 1-2 (Passed 3/14).
+12/15: completed fizzbuzz exercise 10 (passed 7/14).
