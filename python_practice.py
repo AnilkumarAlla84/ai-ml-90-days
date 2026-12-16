@@ -23,17 +23,22 @@ def is_even(n):
 
 # Exercise 3: return the largest number in a list (don't use max()).
 def largest(numbers):
-    pass
+    max_num = numbers[0]
+    for num in numbers:
+        if num > max_num:
+            max_num = num
+    return max_num  
 
 
 # Exercise 4: count how many times `target` appears in `items`.
 def count_occurrences(items, target):
-    pass
+    titems = [n for n in items if n == target]    
+    return len(titems)
 
 
 # Exercise 5: return a new list with each number doubled.
 def double_all(numbers):
-    pass
+    return [n * 2 for n in numbers]
 
 
 # Exercise 6: return the average of a list of numbers.
