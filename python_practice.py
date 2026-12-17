@@ -40,26 +40,24 @@ def count_occurrences(items, target):
 def double_all(numbers):
     return [n * 2 for n in numbers]
 
-
 # Exercise 6: return the average of a list of numbers.
 def average(numbers):
-    pass
-
+    return sum(numbers)/len(numbers)
 
 # Exercise 7: given a dict of name -> score, return the name with the highest score.
 def top_scorer(scores):
-    pass
-
+    topscore = max(scores.values())
+    for name, score in scores.items():
+        if score == topscore:
+            return name
 
 # Exercise 8: count words in a sentence. "the cat sat" -> 3
 def word_count(sentence):
-    pass
-
+    return len(sentence.split(" "))
 
 # Exercise 9: return only the numbers greater than `threshold`.
 def filter_above(numbers, threshold):
-    pass
-
+    return [n for n in numbers if n > threshold]
 
 # Exercise 10: FizzBuzz for one number:
 # divisible by 3 and 5 -> "FizzBuzz"; by 3 -> "Fizz"; by 5 -> "Buzz"; else the number as a string.
