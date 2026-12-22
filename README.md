@@ -12,3 +12,4 @@ Week 1: Python from zero - Complete (Dec 14- Dec 20)
 Week 2: Python + First pandas - In progress (Dec 21- Dec 27)
 ===========================================================
 12/21: completed python lesson on external libraries; loaded S&P 500 Dataset to kaggle notebook
+12/22: completed pandas lesson1; loaded all big 8-tech companies to notebook and ran shape, min-max dates
